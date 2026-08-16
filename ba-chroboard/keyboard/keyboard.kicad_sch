@@ -1,0 +1,106 @@
+(kicad_sch
+    (version 20250114)
+    (generator "eeschema")
+    (generator_version "9.0")
+    (uuid "fbf54b1e-c5ea-405a-9e38-3a6191dc8ca5")
+    (paper "A4")
+    (lib_symbols)
+    (sheet
+        (at 21.59 20.32)
+        (size 23.495 12.065)
+        (exclude_from_sim no)
+        (in_bom yes)
+        (on_board yes)
+        (dnp no)
+        (fields_autoplaced yes)
+        (stroke
+            (width 0.1524)
+            (type solid)
+        )
+        (fill
+            (color 0 0 0 0)
+        )
+        (uuid "a8079d98-c55d-45e4-bbfb-eac420f367bb")
+        (property "Sheetname" "Key Matrix"
+            (at 21.59 19.6084 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+                (font
+                    (size 1.27 1.27)
+                )
+                (justify left bottom)
+            )
+        )
+        (property "Sheetfile" "keyboard-key-matrix.kicad_sch"
+            (at 21.59 32.9696 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+                (font
+                    (size 1.27 1.27)
+                )
+                (justify left top)
+            )
+        )
+        (instances
+            (project "keyboard"
+                (path "/fbf54b1e-c5ea-405a-9e38-3a6191dc8ca5"
+                    (page "2")
+                )
+            )
+        )
+    )
+    (sheet
+        (at 21.59 40.32)
+        (size 23.495 12.065)
+        (exclude_from_sim no)
+        (in_bom yes)
+        (on_board yes)
+        (dnp no)
+        (fields_autoplaced yes)
+        (stroke
+            (width 0.1524)
+            (type solid)
+        )
+        (fill
+            (color 0 0 0 0)
+        )
+        (uuid "bd1d453e-9271-4385-9735-6762c51b9d50")
+        (property "Sheetname" "Led Chain"
+            (at 21.59 39.6084 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+                (font
+                    (size 1.27 1.27)
+                )
+                (justify left bottom)
+            )
+        )
+        (property "Sheetfile" "keyboard-led-chain.kicad_sch"
+            (at 21.59 52.9696 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+                (font
+                    (size 1.27 1.27)
+                )
+                (justify left top)
+            )
+        )
+        (instances
+            (project "keyboard"
+                (path "/fbf54b1e-c5ea-405a-9e38-3a6191dc8ca5"
+                    (page "3")
+                )
+            )
+        )
+    )
+    (sheet_instances
+        (path "/"
+            (page "1")
+        )
+    )
+    (embedded_fonts no)
+)

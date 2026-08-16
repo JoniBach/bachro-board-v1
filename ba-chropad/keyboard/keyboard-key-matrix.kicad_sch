@@ -1,0 +1,1749 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "d8432214-4716-4cb8-af86-52364e351bb0") (paper "A4") (title_block (comment 1 "https://github.com/adamws/kicad-kbplacer") (comment 2 "Auto-generated with kicad-kbplacer, requires validation before production!")) (lib_symbols 
+
+(symbol "Device:D_Small" (pin_numbers (hide yes)) (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) 
+
+(property "Reference" "D" (at -1.27 2.032 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "D_Small" (at -3.81 -2.032 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 0 0 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 0 0 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "Diode, small symbol" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Device" "D" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "ki_keywords" "diode" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(symbol "D_Small_0_1" 
+
+(polyline (pts 
+
+(xy -0.762 0) 
+
+(xy 0.762 0)) (stroke (width 0) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -0.762 -1.016) 
+
+(xy -0.762 1.016)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 0.762 -1.016) 
+
+(xy -0.762 0) 
+
+(xy 0.762 1.016) 
+
+(xy 0.762 -1.016)) (stroke (width 0.254) (type default)) (fill (type none)))) 
+
+(symbol "D_Small_1_1" (pin passive line (at -2.54 0 0) (length 1.778) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 2.54 0 180) (length 1.778) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
+
+(symbol "Device:RotaryEncoder_Switch" (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) 
+
+(property "Reference" "ROT" (at 0 6.604 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "RotaryEncoder_Switch" (at 0 -6.604 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "" (at -3.81 4.064 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 0 6.604 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "ki_keywords" "rotary switch encoder switch push button" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "ki_fp_filters" "RotaryEncoder*Switch*" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(symbol "RotaryEncoder_Switch_0_1" 
+
+(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background))) 
+
+(polyline (pts 
+
+(xy -5.08 2.54) 
+
+(xy -3.81 2.54) 
+
+(xy -3.81 2.032)) (stroke (width 0) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -5.08 0) 
+
+(xy -3.81 0) 
+
+(xy -3.81 -1.016) 
+
+(xy -3.302 -2.032)) (stroke (width 0) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -5.08 -2.54) 
+
+(xy -3.81 -2.54) 
+
+(xy -3.81 -2.032)) (stroke (width 0) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -4.318 0) 
+
+(xy -3.81 0) 
+
+(xy -3.81 1.016) 
+
+(xy -3.302 2.032)) (stroke (width 0) (type default)) (fill (type none))) (circle (center -3.81 0) (radius 0.254) (stroke (width 0) (type default)) (fill (type outline))) 
+
+(polyline (pts 
+
+(xy -0.635 -1.778) 
+
+(xy -0.635 1.778)) (stroke (width 0.254) (type default)) (fill (type none))) (circle (center -0.381 0) (radius 1.905) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -0.381 -1.778) 
+
+(xy -0.381 1.778)) (stroke (width 0.254) (type default)) (fill (type none))) (arc (start -0.381 -2.794) (mid -3.0988 -0.0635) (end -0.381 2.667) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -0.127 1.778) 
+
+(xy -0.127 -1.778)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 0.254 2.921) 
+
+(xy -0.508 2.667) 
+
+(xy 0.127 2.286)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 0.254 -3.048) 
+
+(xy -0.508 -2.794) 
+
+(xy 0.127 -2.413)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 3.81 1.016) 
+
+(xy 3.81 -1.016)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 3.81 0) 
+
+(xy 3.429 0)) (stroke (width 0.254) (type default)) (fill (type none))) (circle (center 4.318 1.016) (radius 0.127) (stroke (width 0.254) (type default)) (fill (type none))) (circle (center 4.318 -1.016) (radius 0.127) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 5.08 2.54) 
+
+(xy 4.318 2.54) 
+
+(xy 4.318 1.016)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 5.08 -2.54) 
+
+(xy 4.318 -2.54) 
+
+(xy 4.318 -1.016)) (stroke (width 0.254) (type default)) (fill (type none)))) 
+
+(symbol "RotaryEncoder_Switch_1_1" (pin passive line (at -7.62 2.54 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "A" (effects (font (size 1.27 1.27))))) (pin passive line (at -7.62 0 0) (length 2.54) (name "C" (effects (font (size 1.27 1.27)))) (number "C" (effects (font (size 1.27 1.27))))) (pin passive line (at -7.62 -2.54 0) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "B" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 2.54 180) (length 2.54) (name "S1" (effects (font (size 1.27 1.27)))) (number "S1" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 -2.54 180) (length 2.54) (name "S2" (effects (font (size 1.27 1.27)))) (number "S2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
+
+(symbol "Mechanical:SW_stab" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes) 
+
+(property "Reference" "S" (at -5.08 6.35 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "SW_stab" (at -5.08 3.81 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "Switch stabilizer" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "ki_keywords" "stabilizer stab" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(symbol "SW_stab_0_1" 
+
+(rectangle (start -5.08 1.27) (end -2.54 -2.54) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start -5.08 -1.524) (end -2.54 -2.54) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start -4.826 2.794) (end -2.794 1.27) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start -4.064 1.27) (end -3.556 2.794) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start -4.064 -1.778) (end 4.064 -2.286) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start -4.064 -2.286) (end -3.556 -1.016) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start 2.54 1.27) (end 5.08 -2.54) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start 2.54 -1.524) (end 5.08 -2.54) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start 2.794 2.794) (end 4.826 1.27) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start 3.556 1.27) (end 4.064 2.794) (stroke (width 0) (type default)) (fill (type none))) 
+
+(rectangle (start 4.064 -2.286) (end 3.556 -1.016) (stroke (width 0) (type default)) (fill (type none)))) (embedded_fonts no)) 
+
+(symbol "Switch:SW_Push_45deg" (pin_numbers (hide yes)) (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) 
+
+(property "Reference" "SW" (at 3.048 1.016 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "SW_Push_45deg" (at 0 -3.81 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "Push button switch, normally open, two pins, 45° tilted" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "ki_keywords" "switch normally-open pushbutton push-button" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(symbol "SW_Push_45deg_0_1" 
+
+(polyline (pts 
+
+(xy -2.54 2.54) 
+
+(xy -1.524 1.524) 
+
+(xy -1.524 1.524)) (stroke (width 0) (type default)) (fill (type none))) (circle (center -1.1684 1.1684) (radius 0.508) (stroke (width 0) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -0.508 2.54) 
+
+(xy 2.54 -0.508)) (stroke (width 0) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 1.016 1.016) 
+
+(xy 2.032 2.032)) (stroke (width 0) (type default)) (fill (type none))) (circle (center 1.143 -1.1938) (radius 0.508) (stroke (width 0) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy 1.524 -1.524) 
+
+(xy 2.54 -2.54) 
+
+(xy 2.54 -2.54) 
+
+(xy 2.54 -2.54)) (stroke (width 0) (type default)) (fill (type none))) (pin passive line (at -2.54 2.54 0) (length 0) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 2.54 -2.54 180) (length 0) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))) (embedded_fonts no) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 29.21 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "973f6ab5-8f8a-41d7-9122-10cd2d8b525f") 
+
+(property "Reference" "SW5" (at 29.21 38.1 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 29.21 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 29.21 43.18 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 29.21 43.18 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 29.21 43.18 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "22f70664-5405-44fd-a198-6539fda20c26")) (pin "2" (uuid "1c956c72-71f2-4708-9f2d-fe5f3d48e25f")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW5") (unit 1))))) 
+
+(wire (pts 
+
+(xy 26.67 40.64) 
+
+(xy 25.4 40.64)) (stroke (width 0) (type default)) (uuid d52f4e97-cb9e-4336-a246-5b6ee2eb8d8a)) 
+
+(wire (pts 
+
+(xy 25.4 40.64) 
+
+(xy 25.4 140.97)) (stroke (width 0) (type default)) (uuid 5220e6e6-03af-4de1-8a97-3e23e1d6e70b)) 
+
+(global_label "COL0" (shape input) (at 25.4 140.97 270) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 1f074304-58a6-4a32-983a-0971ed50f0b3) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 19.1491 140.97 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Device:D_Small") (at 31.75 52.07 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c9985b72-e491-4523-b03c-6a980cf1e1e6") 
+
+(property "Reference" "D5" (at 33.02 50.8 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 33.02 53.34 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 31.75 52.07 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 31.75 52.07 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 31.75 52.07 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 31.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 31.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "087e5ded-6b4c-42d7-aedf-07523f439489")) (pin "2" (uuid "e687d6aa-c831-405c-ac7e-3c096fb1422c")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D5") (unit 1))))) 
+
+(wire (pts 
+
+(xy 31.75 45.72) 
+
+(xy 31.75 49.53)) (stroke (width 0) (type default)) (uuid 07f7bd0f-bbac-41c8-b2e3-bf6da790c5c3)) 
+
+(wire (pts 
+
+(xy 31.75 54.61) 
+
+(xy 31.75 55.88)) (stroke (width 0) (type default)) (uuid ef5a2e1c-ce8d-4a5d-8744-0bac34f32877)) 
+
+(wire (pts 
+
+(xy 31.75 55.88) 
+
+(xy 76.2 55.88)) (stroke (width 0) (type default)) (uuid 844ac56f-7dba-4552-8f04-c5f6c0586620)) 
+
+(global_label "ROW1" (shape input) (at 76.2 55.88 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid b762b91c-6207-4f33-92d1-6e24bae3ef95) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.9491 55.88 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 41.91 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8799c077-9ba2-4dc6-9dbe-601f32a0f075") 
+
+(property "Reference" "SW6" (at 41.91 38.1 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 41.91 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 41.91 43.18 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 41.91 43.18 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 41.91 43.18 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "88847a46-e3fa-4b2b-a495-adcb3727f7e8")) (pin "2" (uuid "bc74835d-75fd-49a4-aacd-7d56094e0dbc")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW6") (unit 1))))) 
+
+(wire (pts 
+
+(xy 39.37 40.64) 
+
+(xy 38.1 40.64)) (stroke (width 0) (type default)) (uuid 2e3120c3-0fe6-497b-ae30-f1c6aa4c8796)) 
+
+(wire (pts 
+
+(xy 38.1 40.64) 
+
+(xy 38.1 140.97)) (stroke (width 0) (type default)) (uuid 9ba90d4b-db6d-4a90-94f0-7ab844a0096f)) 
+
+(global_label "COL1" (shape input) (at 38.1 140.97 270) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 62604a42-d5e6-4175-903c-6caf0a12a652) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 31.8491 140.97 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Device:D_Small") (at 44.45 52.07 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "31a5b42a-64d9-40bf-9369-e7bdcfb9b261") 
+
+(property "Reference" "D6" (at 45.72 50.8 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 45.72 53.34 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 44.45 52.07 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 44.45 52.07 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 44.45 52.07 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 44.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 44.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "19040d95-f709-4298-807f-140a09051512")) (pin "2" (uuid "ce02ef53-475a-428a-9b10-4e2a43b92163")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D6") (unit 1))))) 
+
+(wire (pts 
+
+(xy 44.45 45.72) 
+
+(xy 44.45 49.53)) (stroke (width 0) (type default)) (uuid 25ff48bb-c951-442a-a50e-9d4a6e5d9e0b)) 
+
+(wire (pts 
+
+(xy 44.45 54.61) 
+
+(xy 44.45 55.88)) (stroke (width 0) (type default)) (uuid 5740ebf4-e321-4aaa-8a7b-e28c9404867f)) 
+
+(junction (at 44.45 55.88) (diameter 0) (color 0 0 0 0) (uuid e41cb9c5-9591-40bb-be9b-445ba36f3571)) 
+
+(wire (pts 
+
+(xy 44.45 55.88) 
+
+(xy 76.2 55.88)) (stroke (width 0) (type default)) (uuid a54a4eae-4605-4deb-a873-6c0bc6687f37)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 54.61 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d50d5b0f-d7d1-4eae-bcb9-2ea125e4a280") 
+
+(property "Reference" "SW7" (at 54.61 38.1 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 54.61 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 54.61 43.18 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 54.61 43.18 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 54.61 43.18 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "dad046d5-553f-44e2-b69b-8de4a7889515")) (pin "2" (uuid "58c0a63f-7820-4d1a-8e90-ff9a331953b0")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW7") (unit 1))))) 
+
+(wire (pts 
+
+(xy 52.07 40.64) 
+
+(xy 50.8 40.64)) (stroke (width 0) (type default)) (uuid c4ad824b-3056-4447-9434-5b1533636d32)) 
+
+(wire (pts 
+
+(xy 50.8 40.64) 
+
+(xy 50.8 140.97)) (stroke (width 0) (type default)) (uuid b568d526-61bc-404f-afc7-9504e18a0a95)) 
+
+(global_label "COL2" (shape input) (at 50.8 140.97 270) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 390e5c8f-179d-4eae-8f84-3e2b3820466f) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 44.5491 140.97 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Device:D_Small") (at 57.15 52.07 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "04b071d4-fb5c-4ae3-bc43-c0dfd10a6ce4") 
+
+(property "Reference" "D7" (at 58.42 50.8 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 58.42 53.34 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 57.15 52.07 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 57.15 52.07 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 57.15 52.07 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 57.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 57.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "53da239b-60ae-4a1c-a3f2-72c199dde518")) (pin "2" (uuid "786a70d4-8424-40b0-bc97-2b0244fbbc90")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D7") (unit 1))))) 
+
+(wire (pts 
+
+(xy 57.15 45.72) 
+
+(xy 57.15 49.53)) (stroke (width 0) (type default)) (uuid 76d0c456-f6fb-4220-90df-50113f2555e8)) 
+
+(wire (pts 
+
+(xy 57.15 54.61) 
+
+(xy 57.15 55.88)) (stroke (width 0) (type default)) (uuid d8edb259-b910-4cb5-8c1d-86aefbbd7e91)) 
+
+(junction (at 57.15 55.88) (diameter 0) (color 0 0 0 0) (uuid 557619f9-82a8-40d1-85a2-cada15f5bedc)) 
+
+(wire (pts 
+
+(xy 57.15 55.88) 
+
+(xy 76.2 55.88)) (stroke (width 0) (type default)) (uuid 189db19a-bf66-48f6-86a7-70ddd5f6b829)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 67.31 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1b383202-89d9-4c9d-8496-9751af7a1f1c") 
+
+(property "Reference" "SW8" (at 67.31 38.1 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 67.31 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 67.31 43.18 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 67.31 43.18 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 67.31 43.18 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7febbc45-bc9b-4644-bbda-7057e4f32da4")) (pin "2" (uuid "bac60bc5-35c6-4e86-b2d4-745c678ea4ac")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW8") (unit 1))))) 
+
+(wire (pts 
+
+(xy 64.77 40.64) 
+
+(xy 63.5 40.64)) (stroke (width 0) (type default)) (uuid 9d67b23a-abd3-49c4-a7ff-9d6be0d89b1d)) 
+
+(wire (pts 
+
+(xy 63.5 40.64) 
+
+(xy 63.5 140.97)) (stroke (width 0) (type default)) (uuid 8dc8cb25-c844-47f1-a4d8-edb8cbe81726)) 
+
+(global_label "COL3" (shape input) (at 63.5 140.97 270) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid acce91af-8319-4c20-96e4-74a6729ff9ae) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 57.2491 140.97 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Device:D_Small") (at 69.85 52.07 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "37308094-7bda-417f-b0c9-915ee401ba82") 
+
+(property "Reference" "D8" (at 71.12 50.8 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 71.12 53.34 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 69.85 52.07 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 69.85 52.07 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 69.85 52.07 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 69.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 69.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c89e5546-3503-476e-9245-3d2027ccfbc3")) (pin "2" (uuid "390e24be-e5f6-4db0-9158-033a8d9a34fe")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D8") (unit 1))))) 
+
+(wire (pts 
+
+(xy 69.85 45.72) 
+
+(xy 69.85 49.53)) (stroke (width 0) (type default)) (uuid e2f5fd03-6685-453a-bc3d-f3e54311efb4)) 
+
+(wire (pts 
+
+(xy 69.85 54.61) 
+
+(xy 69.85 55.88)) (stroke (width 0) (type default)) (uuid 8eca607b-a2ed-484d-b861-8de691af4695)) 
+
+(junction (at 69.85 55.88) (diameter 0) (color 0 0 0 0) (uuid b9713b5e-6ff9-445f-9754-85f1e39c6433)) 
+
+(wire (pts 
+
+(xy 69.85 55.88) 
+
+(xy 76.2 55.88)) (stroke (width 0) (type default)) (uuid 444d7d6d-c72c-4d21-aaf7-de5e776f4168)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 29.21 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "53927a04-96db-438b-954c-798a1958a6e3") 
+
+(property "Reference" "SW9" (at 29.21 58.42 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 29.21 59.69 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 29.21 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 29.21 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 29.21 63.5 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "177badd5-9bce-41e1-8bd7-e8eb6f15e73e")) (pin "2" (uuid "265e1b2c-c7be-4334-bc25-67d9b7aac94b")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW9") (unit 1))))) 
+
+(wire (pts 
+
+(xy 26.67 60.96) 
+
+(xy 25.4 60.96)) (stroke (width 0) (type default)) (uuid bb805629-31fb-496e-adaa-00e09bbaafce)) 
+
+(junction (at 25.4 60.96) (diameter 0) (color 0 0 0 0) (uuid 54a8e0b4-1e77-4ce8-993e-71aa52a713c5)) 
+
+(wire (pts 
+
+(xy 25.4 60.96) 
+
+(xy 25.4 140.97)) (stroke (width 0) (type default)) (uuid ea965a80-8f64-43ed-bbc1-77927d3bc142)) 
+
+(symbol (lib_id "Device:D_Small") (at 31.75 72.39 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "24e45295-65fa-47d6-bd06-60b01e588bcb") 
+
+(property "Reference" "D9" (at 33.02 71.12 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 33.02 73.66 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 31.75 72.39 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 31.75 72.39 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 31.75 72.39 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 31.75 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 31.75 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9b99d4b7-664e-4250-a321-7a6168a9eac5")) (pin "2" (uuid "1ccbc12d-ef7c-4733-b174-5f1d4466fe7e")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D9") (unit 1))))) 
+
+(wire (pts 
+
+(xy 31.75 66.04) 
+
+(xy 31.75 69.85)) (stroke (width 0) (type default)) (uuid 2cb8ae65-2a8c-4585-a9e7-75dd17452ac0)) 
+
+(wire (pts 
+
+(xy 31.75 74.93) 
+
+(xy 31.75 76.2)) (stroke (width 0) (type default)) (uuid 85888518-43a2-42cc-ae15-d511ff7179b7)) 
+
+(wire (pts 
+
+(xy 31.75 76.2) 
+
+(xy 76.2 76.2)) (stroke (width 0) (type default)) (uuid 8176ca75-1c75-45ff-be54-302a2daf2afb)) 
+
+(global_label "ROW2" (shape input) (at 76.2 76.2 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid a83e03bb-5774-49eb-b3fc-35ae95221bdc) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.9491 76.2 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 41.91 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b45e0564-0618-46fd-b494-7cdee7750c46") 
+
+(property "Reference" "SW10" (at 41.91 58.42 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 41.91 59.69 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 41.91 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 41.91 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 41.91 63.5 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "82890b38-d8c4-4184-a8fb-f3f0f596c6cc")) (pin "2" (uuid "09159caf-4296-435b-90e1-787b45e31433")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW10") (unit 1))))) 
+
+(wire (pts 
+
+(xy 39.37 60.96) 
+
+(xy 38.1 60.96)) (stroke (width 0) (type default)) (uuid 4295994b-b24a-4502-8791-e5f679910ace)) 
+
+(junction (at 38.1 60.96) (diameter 0) (color 0 0 0 0) (uuid cb5fcae0-cbec-4c60-b104-b2d87617598c)) 
+
+(wire (pts 
+
+(xy 38.1 60.96) 
+
+(xy 38.1 140.97)) (stroke (width 0) (type default)) (uuid 35991610-bff2-49a8-8748-a1ab6a84bd54)) 
+
+(symbol (lib_id "Device:D_Small") (at 44.45 72.39 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d8303bfb-e8d0-4282-a1ad-b78503de595d") 
+
+(property "Reference" "D10" (at 45.72 71.12 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 45.72 73.66 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 44.45 72.39 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 44.45 72.39 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 44.45 72.39 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 44.45 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 44.45 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c8dfc1d9-ff0a-4035-9d78-3adef02493ac")) (pin "2" (uuid "44d87813-9044-4253-9d8c-e03b36a83c2f")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D10") (unit 1))))) 
+
+(wire (pts 
+
+(xy 44.45 66.04) 
+
+(xy 44.45 69.85)) (stroke (width 0) (type default)) (uuid f774c2b9-2760-4515-bbe2-231d774566fc)) 
+
+(wire (pts 
+
+(xy 44.45 74.93) 
+
+(xy 44.45 76.2)) (stroke (width 0) (type default)) (uuid 59c64b6c-5754-46f7-9335-357c6a1d68a3)) 
+
+(junction (at 44.45 76.2) (diameter 0) (color 0 0 0 0) (uuid 54118e7b-7c72-4d88-8686-9539318765be)) 
+
+(wire (pts 
+
+(xy 44.45 76.2) 
+
+(xy 76.2 76.2)) (stroke (width 0) (type default)) (uuid ee4ae706-06f0-46f1-b453-9d09f290432e)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 54.61 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "926b62f2-9358-4a06-8d64-a25e1bbfe1df") 
+
+(property "Reference" "SW11" (at 54.61 58.42 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 54.61 59.69 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 54.61 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 54.61 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 54.61 63.5 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "9c21c584-783b-4e2e-9007-47b4c957df5f")) (pin "2" (uuid "f997ca06-e251-46fb-9bbb-1da6aba7aec5")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW11") (unit 1))))) 
+
+(wire (pts 
+
+(xy 52.07 60.96) 
+
+(xy 50.8 60.96)) (stroke (width 0) (type default)) (uuid a33b8dba-9cdd-4456-a562-796a483cf29e)) 
+
+(junction (at 50.8 60.96) (diameter 0) (color 0 0 0 0) (uuid c1808262-628a-4c3d-a214-32e71d717ed7)) 
+
+(wire (pts 
+
+(xy 50.8 60.96) 
+
+(xy 50.8 140.97)) (stroke (width 0) (type default)) (uuid c60a837d-3228-4392-b483-2f61f7e2d59f)) 
+
+(symbol (lib_id "Device:D_Small") (at 57.15 72.39 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a96f2edb-43e9-4c71-8a91-d7e217ec05f0") 
+
+(property "Reference" "D11" (at 58.42 71.12 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 58.42 73.66 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 57.15 72.39 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 57.15 72.39 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 57.15 72.39 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 57.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 57.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "502ca268-4d1c-4228-9348-bbeba7a19e4c")) (pin "2" (uuid "c7a8dced-6f79-4a49-b759-3eb1c96b78da")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D11") (unit 1))))) 
+
+(wire (pts 
+
+(xy 57.15 66.04) 
+
+(xy 57.15 69.85)) (stroke (width 0) (type default)) (uuid 153dbaad-f5d3-46cd-8d5d-1ca09e52d2b3)) 
+
+(wire (pts 
+
+(xy 57.15 74.93) 
+
+(xy 57.15 76.2)) (stroke (width 0) (type default)) (uuid 539b7868-f8b2-41ad-b7f1-4c0f80eece82)) 
+
+(junction (at 57.15 76.2) (diameter 0) (color 0 0 0 0) (uuid c9342813-9604-411c-858e-a494ca2831e0)) 
+
+(wire (pts 
+
+(xy 57.15 76.2) 
+
+(xy 76.2 76.2)) (stroke (width 0) (type default)) (uuid 34f20b90-50c4-47ac-9d83-b7c25868c711)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 67.31 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "424f2af4-e970-48ba-94ce-e693635895b4") 
+
+(property "Reference" "SW12" (at 67.31 58.42 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 67.31 59.69 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 67.31 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 67.31 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 67.31 63.5 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7c43934e-32ba-45de-a26d-33d190cfb48a")) (pin "2" (uuid "e9f4dcd9-8d7e-4e16-b00d-c6e9bf7bce6c")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW12") (unit 1))))) 
+
+(wire (pts 
+
+(xy 64.77 60.96) 
+
+(xy 63.5 60.96)) (stroke (width 0) (type default)) (uuid 806acac1-d0a2-461a-8d78-34ed0713b046)) 
+
+(junction (at 63.5 60.96) (diameter 0) (color 0 0 0 0) (uuid 480a897a-0d9d-4701-8ce6-3a0ef5ea387c)) 
+
+(wire (pts 
+
+(xy 63.5 60.96) 
+
+(xy 63.5 140.97)) (stroke (width 0) (type default)) (uuid dde1c750-1bd7-46be-bd1f-3621629f8b7b)) 
+
+(symbol (lib_id "Device:D_Small") (at 69.85 72.39 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0306d1c6-fcfe-4164-b8a5-6ebf13de3f92") 
+
+(property "Reference" "D12" (at 71.12 71.12 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 71.12 73.66 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 69.85 72.39 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 69.85 72.39 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 69.85 72.39 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 69.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 69.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c7ae67a2-2a0c-4056-a273-8895ba987034")) (pin "2" (uuid "209fd2e3-fb5a-4fc3-bff7-d85a1904bfe2")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D12") (unit 1))))) 
+
+(wire (pts 
+
+(xy 69.85 66.04) 
+
+(xy 69.85 69.85)) (stroke (width 0) (type default)) (uuid 07891354-6851-44d5-ac76-500221f91108)) 
+
+(wire (pts 
+
+(xy 69.85 74.93) 
+
+(xy 69.85 76.2)) (stroke (width 0) (type default)) (uuid a7be3ad0-bbf6-4d14-bc25-3c8e88520fe3)) 
+
+(junction (at 69.85 76.2) (diameter 0) (color 0 0 0 0) (uuid c6d32009-af87-41ad-8d35-f66054bba7a2)) 
+
+(wire (pts 
+
+(xy 69.85 76.2) 
+
+(xy 76.2 76.2)) (stroke (width 0) (type default)) (uuid e506457f-043c-4011-a183-b83bdad23a54)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 29.21 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "516d95d2-436e-45e3-9f5e-8a5a040d6340") 
+
+(property "Reference" "SW13" (at 29.21 78.74 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 29.21 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 29.21 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 29.21 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 29.21 83.82 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f019da53-43fa-4425-a449-367f3f31f2d4")) (pin "2" (uuid "01ddde76-1b65-48bd-815d-b4106f2e03d6")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW13") (unit 1))))) 
+
+(wire (pts 
+
+(xy 26.67 81.28) 
+
+(xy 25.4 81.28)) (stroke (width 0) (type default)) (uuid 69b34524-d27e-4f6c-bc43-28a3a9b04cad)) 
+
+(junction (at 25.4 81.28) (diameter 0) (color 0 0 0 0) (uuid 35845cb0-8de8-482c-a01b-0f9fd14a8a39)) 
+
+(wire (pts 
+
+(xy 25.4 81.28) 
+
+(xy 25.4 140.97)) (stroke (width 0) (type default)) (uuid 4a9cb675-4cd5-446a-9994-4c3284c9416b)) 
+
+(symbol (lib_id "Device:D_Small") (at 31.75 92.71 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ae28f1f2-933c-45c1-a8dd-84b6aa430693") 
+
+(property "Reference" "D13" (at 33.02 91.44 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 33.02 93.98 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 31.75 92.71 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 31.75 92.71 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 31.75 92.71 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 31.75 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 31.75 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "180a4260-930e-4d90-956f-d0d50100121c")) (pin "2" (uuid "5a2e54d3-22c3-4ac2-8936-34c8775bd3d7")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D13") (unit 1))))) 
+
+(wire (pts 
+
+(xy 31.75 86.36) 
+
+(xy 31.75 90.17)) (stroke (width 0) (type default)) (uuid 5e9f72f6-275b-4c86-9d84-c49193f162c2)) 
+
+(wire (pts 
+
+(xy 31.75 95.25) 
+
+(xy 31.75 96.52)) (stroke (width 0) (type default)) (uuid ed499f3e-65fd-4abe-b822-5f766a3f4d2d)) 
+
+(wire (pts 
+
+(xy 31.75 96.52) 
+
+(xy 76.2 96.52)) (stroke (width 0) (type default)) (uuid 37f96744-162a-4423-bab6-3bf785d51685)) 
+
+(global_label "ROW3" (shape input) (at 76.2 96.52 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid d46d735d-7fe3-496c-a953-fd3ce3fbd894) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.9491 96.52 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 41.91 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0ad08e85-7e26-4d6d-9e12-28bcadf27e7f") 
+
+(property "Reference" "SW14" (at 41.91 78.74 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 41.91 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 41.91 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 41.91 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 41.91 83.82 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "e7c04365-740b-4a15-ab3a-88a418f5d6ac")) (pin "2" (uuid "4599c46a-a6ab-4bc9-a479-079f62593666")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW14") (unit 1))))) 
+
+(wire (pts 
+
+(xy 39.37 81.28) 
+
+(xy 38.1 81.28)) (stroke (width 0) (type default)) (uuid a5a3b684-617e-463b-b7bb-b6d518ad7276)) 
+
+(junction (at 38.1 81.28) (diameter 0) (color 0 0 0 0) (uuid 785beba8-dd3a-447e-9ec8-56009a9cb0e9)) 
+
+(wire (pts 
+
+(xy 38.1 81.28) 
+
+(xy 38.1 140.97)) (stroke (width 0) (type default)) (uuid 59ecea32-6f7e-4fb2-aa5e-066d47e2a85f)) 
+
+(symbol (lib_id "Device:D_Small") (at 44.45 92.71 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "70b44da8-51dc-4d81-9713-1297cbe9fbaa") 
+
+(property "Reference" "D14" (at 45.72 91.44 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 45.72 93.98 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 44.45 92.71 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 44.45 92.71 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 44.45 92.71 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 44.45 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 44.45 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4fff108a-011e-4ec8-9512-d6b24e056be8")) (pin "2" (uuid "fc2d242a-7ec7-41f8-817c-084eda2e9024")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D14") (unit 1))))) 
+
+(wire (pts 
+
+(xy 44.45 86.36) 
+
+(xy 44.45 90.17)) (stroke (width 0) (type default)) (uuid 2c69928c-02da-4500-a473-500ece684e9a)) 
+
+(wire (pts 
+
+(xy 44.45 95.25) 
+
+(xy 44.45 96.52)) (stroke (width 0) (type default)) (uuid 1c4fa5e5-7464-4fe3-a7bc-98ca87ba3817)) 
+
+(junction (at 44.45 96.52) (diameter 0) (color 0 0 0 0) (uuid 7951c7e7-3ae5-4fcb-bd19-25643f92614f)) 
+
+(wire (pts 
+
+(xy 44.45 96.52) 
+
+(xy 76.2 96.52)) (stroke (width 0) (type default)) (uuid cf68da12-963a-48ac-ac9b-8eb96e683a50)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 54.61 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7475a51f-81b7-4804-aa05-cc5ae7d55b9b") 
+
+(property "Reference" "SW15" (at 54.61 78.74 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 54.61 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 54.61 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 54.61 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 54.61 83.82 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "d29d7453-bafe-4c72-80c1-8c6612db66c7")) (pin "2" (uuid "c281e852-1d34-4b93-820e-7ef55c03de36")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW15") (unit 1))))) 
+
+(wire (pts 
+
+(xy 52.07 81.28) 
+
+(xy 50.8 81.28)) (stroke (width 0) (type default)) (uuid 67542bdc-0d92-4acd-b4bc-c18095d75e4b)) 
+
+(junction (at 50.8 81.28) (diameter 0) (color 0 0 0 0) (uuid b63afa46-0758-415f-b8ee-2552ee1c7efe)) 
+
+(wire (pts 
+
+(xy 50.8 81.28) 
+
+(xy 50.8 140.97)) (stroke (width 0) (type default)) (uuid b83eff4a-57ea-490d-ba86-d56e61592ed0)) 
+
+(symbol (lib_id "Device:D_Small") (at 57.15 92.71 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e30da527-a74b-4578-a2f1-cf054843a2e4") 
+
+(property "Reference" "D15" (at 58.42 91.44 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 58.42 93.98 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 57.15 92.71 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 57.15 92.71 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 57.15 92.71 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 57.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 57.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b8a5629f-946d-448f-bd3a-3b0344cfe0d6")) (pin "2" (uuid "ccc94592-d535-4334-9c28-e2e116bc73e9")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D15") (unit 1))))) 
+
+(wire (pts 
+
+(xy 57.15 86.36) 
+
+(xy 57.15 90.17)) (stroke (width 0) (type default)) (uuid 5677001e-0127-483e-b080-b1e46c004995)) 
+
+(wire (pts 
+
+(xy 57.15 95.25) 
+
+(xy 57.15 96.52)) (stroke (width 0) (type default)) (uuid 685cac6a-f9fd-4907-814d-11c3a81ff0f9)) 
+
+(junction (at 57.15 96.52) (diameter 0) (color 0 0 0 0) (uuid 56e8e710-1928-4178-865d-03270dcdd36f)) 
+
+(wire (pts 
+
+(xy 57.15 96.52) 
+
+(xy 76.2 96.52)) (stroke (width 0) (type default)) (uuid f9dcf346-11dd-48e8-a425-6800782cdf1e)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 67.31 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1e5b70ec-ddc3-4279-bba7-33b2698e9457") 
+
+(property "Reference" "SW16" (at 67.31 78.74 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 67.31 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 67.31 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 67.31 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 67.31 83.82 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f0f10926-afdc-4fc1-ba04-d99ef821ab52")) (pin "2" (uuid "d5e141fa-d74c-408e-9e93-151ca3968b8a")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW16") (unit 1))))) 
+
+(wire (pts 
+
+(xy 64.77 81.28) 
+
+(xy 63.5 81.28)) (stroke (width 0) (type default)) (uuid 4089baab-67a0-4007-957b-29dbcb14e0fb)) 
+
+(junction (at 63.5 81.28) (diameter 0) (color 0 0 0 0) (uuid 4ca3a329-d47e-4a2f-9133-4253e386afd9)) 
+
+(wire (pts 
+
+(xy 63.5 81.28) 
+
+(xy 63.5 140.97)) (stroke (width 0) (type default)) (uuid 44be7f0d-b843-42ee-b2b6-ee9bdd34cff5)) 
+
+(symbol (lib_id "Device:D_Small") (at 69.85 92.71 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c166ab28-1112-4f75-bc6d-58b9dea780e2") 
+
+(property "Reference" "D16" (at 71.12 91.44 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 71.12 93.98 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 69.85 92.71 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 69.85 92.71 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 69.85 92.71 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 69.85 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 69.85 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b570f43a-598f-4a1b-87be-7ede932f89e4")) (pin "2" (uuid "d3c02369-1a0d-45e3-a8b6-bed46231b3d0")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D16") (unit 1))))) 
+
+(wire (pts 
+
+(xy 69.85 86.36) 
+
+(xy 69.85 90.17)) (stroke (width 0) (type default)) (uuid e7443174-2918-4e6d-8bf2-c4a325b969cc)) 
+
+(wire (pts 
+
+(xy 69.85 95.25) 
+
+(xy 69.85 96.52)) (stroke (width 0) (type default)) (uuid bab564ee-1a11-479a-ae1f-7aafe651c3f7)) 
+
+(junction (at 69.85 96.52) (diameter 0) (color 0 0 0 0) (uuid 91a2101c-9fa1-458f-b349-cdfaa76f0c2c)) 
+
+(wire (pts 
+
+(xy 69.85 96.52) 
+
+(xy 76.2 96.52)) (stroke (width 0) (type default)) (uuid 1166159a-b355-4d79-9ee6-adc536322f0d)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 29.21 104.14 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "693246f4-fb0b-4f8f-8b8a-58731c566f83") 
+
+(property "Reference" "SW17" (at 29.21 99.06 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 29.21 100.33 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 29.21 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 29.21 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 29.21 104.14 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "aa779831-98a7-4260-ae36-a500380b89a2")) (pin "2" (uuid "275443af-12c7-40cd-ab9e-980f0f79fe06")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW17") (unit 1))))) 
+
+(wire (pts 
+
+(xy 26.67 101.6) 
+
+(xy 25.4 101.6)) (stroke (width 0) (type default)) (uuid 45cbfc98-a396-4623-bfd1-8e1a889a3d9d)) 
+
+(junction (at 25.4 101.6) (diameter 0) (color 0 0 0 0) (uuid 7643f75d-d49a-48df-9b08-a6d70b0c8baa)) 
+
+(wire (pts 
+
+(xy 25.4 101.6) 
+
+(xy 25.4 140.97)) (stroke (width 0) (type default)) (uuid 695ef372-6912-4a42-aa3d-0117ae6acda2)) 
+
+(symbol (lib_id "Device:D_Small") (at 31.75 113.03 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3d843ece-e8d5-4066-bc52-94db1d8cdb78") 
+
+(property "Reference" "D17" (at 33.02 111.76 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 33.02 114.3 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 31.75 113.03 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 31.75 113.03 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 31.75 113.03 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 31.75 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 31.75 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8fad5fbd-965a-488c-b48d-59e56d0a7d81")) (pin "2" (uuid "d3d9364c-bfe1-4bdc-8fe0-d0ad2a886781")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D17") (unit 1))))) 
+
+(wire (pts 
+
+(xy 31.75 106.68) 
+
+(xy 31.75 110.49)) (stroke (width 0) (type default)) (uuid cf292d12-d7c2-4144-9da2-b1c80865c151)) 
+
+(wire (pts 
+
+(xy 31.75 115.57) 
+
+(xy 31.75 116.84)) (stroke (width 0) (type default)) (uuid 60617724-5f4b-44c4-89de-2df867d5d34d)) 
+
+(wire (pts 
+
+(xy 31.75 116.84) 
+
+(xy 76.2 116.84)) (stroke (width 0) (type default)) (uuid cade8c89-93da-4187-9ee1-800960d1912c)) 
+
+(global_label "ROW4" (shape input) (at 76.2 116.84 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 6dc0f24a-16cd-45f5-bc2d-3d830ffe6a1c) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.9491 116.84 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 41.91 104.14 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "feda6f96-d8b9-4dc1-adf0-819335e31d51") 
+
+(property "Reference" "SW18" (at 41.91 99.06 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 41.91 100.33 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 41.91 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 41.91 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 41.91 104.14 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "fcebcc81-afbf-44b7-b224-a3400cb832e1")) (pin "2" (uuid "979de86f-73bb-4d75-b837-76472994b632")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW18") (unit 1))))) 
+
+(wire (pts 
+
+(xy 39.37 101.6) 
+
+(xy 38.1 101.6)) (stroke (width 0) (type default)) (uuid 69d38a66-a36d-45d8-9620-13a20cce9c74)) 
+
+(junction (at 38.1 101.6) (diameter 0) (color 0 0 0 0) (uuid a4f1e880-5915-45d8-a5f0-73f0fbc71f70)) 
+
+(wire (pts 
+
+(xy 38.1 101.6) 
+
+(xy 38.1 140.97)) (stroke (width 0) (type default)) (uuid c509ed62-d5e2-4860-a2f6-f21422419af7)) 
+
+(symbol (lib_id "Device:D_Small") (at 44.45 113.03 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "db5aec2c-5346-4535-abe7-bc10df76f4d1") 
+
+(property "Reference" "D18" (at 45.72 111.76 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 45.72 114.3 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 44.45 113.03 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 44.45 113.03 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 44.45 113.03 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 44.45 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 44.45 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8e2709a4-49ea-46ad-8034-85cea45ac751")) (pin "2" (uuid "fb30ea5b-2091-4795-9b1c-60e73cf85e63")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D18") (unit 1))))) 
+
+(wire (pts 
+
+(xy 44.45 106.68) 
+
+(xy 44.45 110.49)) (stroke (width 0) (type default)) (uuid 321d5702-d64e-4ef7-9064-a140f1350169)) 
+
+(wire (pts 
+
+(xy 44.45 115.57) 
+
+(xy 44.45 116.84)) (stroke (width 0) (type default)) (uuid a050e2b3-5ab5-4247-9ae9-84f6628d6b06)) 
+
+(junction (at 44.45 116.84) (diameter 0) (color 0 0 0 0) (uuid 1d05cec7-da90-4fb8-9502-f18b171a4c6a)) 
+
+(wire (pts 
+
+(xy 44.45 116.84) 
+
+(xy 76.2 116.84)) (stroke (width 0) (type default)) (uuid 752ea016-cf71-4ea6-99c1-fe1eeff4605f)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 54.61 104.14 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a2fce50b-17c7-4399-9d81-443fa286ec9c") 
+
+(property "Reference" "SW19" (at 54.61 99.06 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 54.61 100.33 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 54.61 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 54.61 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 54.61 104.14 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "a97fc439-3517-4759-9153-a7b365049522")) (pin "2" (uuid "b7b5b63b-9b6d-4cfd-be5a-ca1db01bc684")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW19") (unit 1))))) 
+
+(wire (pts 
+
+(xy 52.07 101.6) 
+
+(xy 50.8 101.6)) (stroke (width 0) (type default)) (uuid 7d946187-4709-457f-8a78-0366a2cb0910)) 
+
+(junction (at 50.8 101.6) (diameter 0) (color 0 0 0 0) (uuid 081ad438-c420-4464-a687-7c5d0baca9db)) 
+
+(wire (pts 
+
+(xy 50.8 101.6) 
+
+(xy 50.8 140.97)) (stroke (width 0) (type default)) (uuid 6c896847-a02d-4bc0-a949-0e61b07154fe)) 
+
+(symbol (lib_id "Device:D_Small") (at 57.15 113.03 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "025645c7-de8d-42e5-a8bb-a1900012529e") 
+
+(property "Reference" "D19" (at 58.42 111.76 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 58.42 114.3 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 57.15 113.03 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 57.15 113.03 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 57.15 113.03 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 57.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 57.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f4c86ed8-5a66-4712-9e81-1e657b8940b4")) (pin "2" (uuid "d3844826-15b5-4270-afdc-b0d3fdf2838b")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D19") (unit 1))))) 
+
+(wire (pts 
+
+(xy 57.15 106.68) 
+
+(xy 57.15 110.49)) (stroke (width 0) (type default)) (uuid 15d96ffb-60e1-439f-95c0-99f36fe434ec)) 
+
+(wire (pts 
+
+(xy 57.15 115.57) 
+
+(xy 57.15 116.84)) (stroke (width 0) (type default)) (uuid 3250a34e-e9c5-4359-b2bc-f261ea3571ec)) 
+
+(junction (at 57.15 116.84) (diameter 0) (color 0 0 0 0) (uuid 40b52da7-5271-4dc9-b0dc-e21a85d5bf04)) 
+
+(wire (pts 
+
+(xy 57.15 116.84) 
+
+(xy 76.2 116.84)) (stroke (width 0) (type default)) (uuid 48928d5a-3303-45e6-b093-dc0ae4446c1b)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 67.31 104.14 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1bcbd0b9-b56f-4c90-91e9-1292de4ce6ba") 
+
+(property "Reference" "SW20" (at 67.31 99.06 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 67.31 100.33 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 67.31 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 67.31 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 67.31 104.14 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "98539b51-dbb1-467a-9cd9-fe7cb3bfd252")) (pin "2" (uuid "1c01a187-1646-41ec-84fa-8fc509a220ab")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW20") (unit 1))))) 
+
+(wire (pts 
+
+(xy 64.77 101.6) 
+
+(xy 63.5 101.6)) (stroke (width 0) (type default)) (uuid 73d10df8-5714-4170-ac50-179b08cdf8a2)) 
+
+(junction (at 63.5 101.6) (diameter 0) (color 0 0 0 0) (uuid 32a9cad5-3c43-4191-a5be-8adddfd2ed28)) 
+
+(wire (pts 
+
+(xy 63.5 101.6) 
+
+(xy 63.5 140.97)) (stroke (width 0) (type default)) (uuid 0abef88b-7837-4508-b12f-d821a26d680c)) 
+
+(symbol (lib_id "Device:D_Small") (at 69.85 113.03 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5ab2802f-01ae-4300-95c6-acbb57d0652f") 
+
+(property "Reference" "D20" (at 71.12 111.76 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 71.12 114.3 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 69.85 113.03 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 69.85 113.03 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 69.85 113.03 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 69.85 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 69.85 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8ea6598c-8880-4e82-9291-f208530afeea")) (pin "2" (uuid "e388ac0a-b911-4dc1-b59a-cab7223a7b3b")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D20") (unit 1))))) 
+
+(wire (pts 
+
+(xy 69.85 106.68) 
+
+(xy 69.85 110.49)) (stroke (width 0) (type default)) (uuid ac86dd4a-877b-4f3a-aa44-9beb8b982905)) 
+
+(wire (pts 
+
+(xy 69.85 115.57) 
+
+(xy 69.85 116.84)) (stroke (width 0) (type default)) (uuid 2b5ff563-8f23-4015-95b6-6de592a6fac5)) 
+
+(junction (at 69.85 116.84) (diameter 0) (color 0 0 0 0) (uuid 2a65d6f7-1d97-468d-9897-d6f2e0b4ec3f)) 
+
+(wire (pts 
+
+(xy 69.85 116.84) 
+
+(xy 76.2 116.84)) (stroke (width 0) (type default)) (uuid 9351db71-84f1-4bfc-a383-02a05fd03bfe)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 29.21 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2c103e0f-c0e7-43b5-bff0-f80f1f8eb325") 
+
+(property "Reference" "SW21" (at 29.21 119.38 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 29.21 120.65 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 29.21 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 29.21 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 29.21 124.46 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "afeddf5e-70ae-49fb-8c99-11820b0a8c1a")) (pin "2" (uuid "ad15e5a4-3e98-471c-8cd0-268fdf5d9c8d")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW21") (unit 1))))) 
+
+(wire (pts 
+
+(xy 26.67 121.92) 
+
+(xy 25.4 121.92)) (stroke (width 0) (type default)) (uuid 38204bd3-5d50-4f4d-8f57-6e6550ea1c59)) 
+
+(junction (at 25.4 121.92) (diameter 0) (color 0 0 0 0) (uuid 5321d740-508c-433d-8509-b51c4012bc9c)) 
+
+(wire (pts 
+
+(xy 25.4 121.92) 
+
+(xy 25.4 140.97)) (stroke (width 0) (type default)) (uuid c6fd23e8-4754-4b53-81bb-f9e9a136443e)) 
+
+(symbol (lib_id "Device:D_Small") (at 31.75 133.35 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c4c5659d-c342-4d33-8ab6-cc08f58a03c8") 
+
+(property "Reference" "D21" (at 33.02 132.08 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 33.02 134.62 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 31.75 133.35 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 31.75 133.35 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 31.75 133.35 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 31.75 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 31.75 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0f305d98-bf32-4c14-b22f-1cbee1514bce")) (pin "2" (uuid "224e3fa2-6a54-478b-8df6-3899987f17d2")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D21") (unit 1))))) 
+
+(wire (pts 
+
+(xy 31.75 127.0) 
+
+(xy 31.75 130.81)) (stroke (width 0) (type default)) (uuid 1c6ce5b2-8d92-4fb9-b0f2-0bb64317f4f8)) 
+
+(wire (pts 
+
+(xy 31.75 135.89) 
+
+(xy 31.75 137.16)) (stroke (width 0) (type default)) (uuid 9a511edf-956d-4893-a66f-e8452c783821)) 
+
+(wire (pts 
+
+(xy 31.75 137.16) 
+
+(xy 76.2 137.16)) (stroke (width 0) (type default)) (uuid 3d32a304-76b7-4d65-8bf9-d9b4a71f2b2b)) 
+
+(global_label "ROW5" (shape input) (at 76.2 137.16 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 2529b440-f9e9-4134-b462-4d83f35c64a1) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.9491 137.16 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 41.91 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4f4616eb-df7f-4b06-af02-4cfb45e68ab7") 
+
+(property "Reference" "SW22" (at 41.91 119.38 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 41.91 120.65 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 41.91 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 41.91 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 41.91 124.46 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "5b546b43-d198-4217-b10b-5bec1e21273c")) (pin "2" (uuid "66a63c62-65fa-418b-916f-8146ddb8b9a6")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW22") (unit 1))))) 
+
+(wire (pts 
+
+(xy 39.37 121.92) 
+
+(xy 38.1 121.92)) (stroke (width 0) (type default)) (uuid c08b54a7-dd9f-48d3-8c50-5a1567477788)) 
+
+(junction (at 38.1 121.92) (diameter 0) (color 0 0 0 0) (uuid 7519fe03-5445-4dad-94c2-1c37da6865c6)) 
+
+(wire (pts 
+
+(xy 38.1 121.92) 
+
+(xy 38.1 140.97)) (stroke (width 0) (type default)) (uuid d6e67b75-93d7-47b1-9bf4-3d37cf4cc574)) 
+
+(symbol (lib_id "Device:D_Small") (at 44.45 133.35 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dedb8e2b-7d83-4802-ab1f-47de41daf283") 
+
+(property "Reference" "D22" (at 45.72 132.08 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 45.72 134.62 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 44.45 133.35 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 44.45 133.35 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 44.45 133.35 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 44.45 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 44.45 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f5cbf3b6-e7d2-4c7d-97df-962134d2d8a1")) (pin "2" (uuid "e6dded74-4656-4044-85d4-7d125f6e9194")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D22") (unit 1))))) 
+
+(wire (pts 
+
+(xy 44.45 127.0) 
+
+(xy 44.45 130.81)) (stroke (width 0) (type default)) (uuid b718eb82-3893-43f2-b7a8-166f7033342e)) 
+
+(wire (pts 
+
+(xy 44.45 135.89) 
+
+(xy 44.45 137.16)) (stroke (width 0) (type default)) (uuid 90905e73-edfe-45bb-a677-9fe5671d036c)) 
+
+(junction (at 44.45 137.16) (diameter 0) (color 0 0 0 0) (uuid b0e08fe8-cd07-4912-83a2-aa9592cb37ab)) 
+
+(wire (pts 
+
+(xy 44.45 137.16) 
+
+(xy 76.2 137.16)) (stroke (width 0) (type default)) (uuid 54681b8f-a146-4a48-ac4d-1600762f558b)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 54.61 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0d1e0124-b590-4b7f-97f7-1c92fbb35465") 
+
+(property "Reference" "SW23" (at 54.61 119.38 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 54.61 120.65 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 54.61 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 54.61 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 54.61 124.46 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "6bdc7d5a-5e5e-4c22-83fe-fcd66135306f")) (pin "2" (uuid "1e5cbb45-9cf5-40e5-9646-6110cd3caa6c")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW23") (unit 1))))) 
+
+(wire (pts 
+
+(xy 52.07 121.92) 
+
+(xy 50.8 121.92)) (stroke (width 0) (type default)) (uuid 1965554a-fdbd-44e2-b000-853ac0bd83e7)) 
+
+(junction (at 50.8 121.92) (diameter 0) (color 0 0 0 0) (uuid b759958f-d64d-451d-b22a-6fc0b3e73846)) 
+
+(wire (pts 
+
+(xy 50.8 121.92) 
+
+(xy 50.8 140.97)) (stroke (width 0) (type default)) (uuid cfe6a37c-8113-4342-b0f5-c099031e9798)) 
+
+(symbol (lib_id "Device:D_Small") (at 57.15 133.35 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8b2797e2-722d-4ad8-b65b-03e17824281f") 
+
+(property "Reference" "D23" (at 58.42 132.08 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 58.42 134.62 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 57.15 133.35 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 57.15 133.35 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 57.15 133.35 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 57.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 57.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "fef7cc31-d0d0-4973-a042-e9aeaa71735b")) (pin "2" (uuid "30fa9006-8f58-4983-97d8-20be37072e37")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D23") (unit 1))))) 
+
+(wire (pts 
+
+(xy 57.15 127.0) 
+
+(xy 57.15 130.81)) (stroke (width 0) (type default)) (uuid d78e4ffa-ef3f-48c5-a491-f89ef12fcb12)) 
+
+(wire (pts 
+
+(xy 57.15 135.89) 
+
+(xy 57.15 137.16)) (stroke (width 0) (type default)) (uuid 834ac87c-fd5b-4183-8820-6f5730eaa465)) 
+
+(junction (at 57.15 137.16) (diameter 0) (color 0 0 0 0) (uuid a89ca053-efdb-4691-82f1-d354dadc34de)) 
+
+(wire (pts 
+
+(xy 57.15 137.16) 
+
+(xy 76.2 137.16)) (stroke (width 0) (type default)) (uuid 74bfaa5c-9732-47a3-8bda-4a10a1b0be0e)) 
+
+(symbol (lib_id "Switch:SW_Push_45deg") (at 67.31 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "52681a5f-697f-43f4-80f9-ffaf6446bd89") 
+
+(property "Reference" "SW24" (at 67.31 119.38 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "SW_Push" (at 67.31 120.65 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Footprint" "Switch_Keyboard_Kailh:SW_Kailh_Choc_V1V2_1.00u" (at 67.31 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 67.31 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 67.31 124.46 0) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "d84fef9f-04ca-483e-a03c-ab5b8792ccde")) (pin "2" (uuid "5263b6c6-9e97-44b8-81fd-a44ebd205829")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW24") (unit 1))))) 
+
+(wire (pts 
+
+(xy 64.77 121.92) 
+
+(xy 63.5 121.92)) (stroke (width 0) (type default)) (uuid dddb8aa6-3128-4080-9dd4-4248f8681d3c)) 
+
+(junction (at 63.5 121.92) (diameter 0) (color 0 0 0 0) (uuid 5853d5a3-5d66-478c-8332-4f70f0266dc0)) 
+
+(wire (pts 
+
+(xy 63.5 121.92) 
+
+(xy 63.5 140.97)) (stroke (width 0) (type default)) (uuid d83d10fd-a358-4d81-9d91-cbd9e73aecd6)) 
+
+(symbol (lib_id "Device:D_Small") (at 69.85 133.35 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1e2b9563-5887-404e-b1bd-8ce93772d1af") 
+
+(property "Reference" "D24" (at 71.12 132.08 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 71.12 134.62 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 69.85 133.35 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 69.85 133.35 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 69.85 133.35 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 69.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 69.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1cb9b0d9-fa90-45e6-832b-361c5db77a6c")) (pin "2" (uuid "254c9989-dd50-4253-b612-d2b91e27bf23")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D24") (unit 1))))) 
+
+(wire (pts 
+
+(xy 69.85 127.0) 
+
+(xy 69.85 130.81)) (stroke (width 0) (type default)) (uuid 4855ef21-7746-4754-873d-ece223d05acb)) 
+
+(wire (pts 
+
+(xy 69.85 135.89) 
+
+(xy 69.85 137.16)) (stroke (width 0) (type default)) (uuid 45a6cdb3-b14c-4365-a0bc-5de0414aa843)) 
+
+(junction (at 69.85 137.16) (diameter 0) (color 0 0 0 0) (uuid 26781f9f-7ae1-4230-8524-d335808ed6d0)) 
+
+(wire (pts 
+
+(xy 69.85 137.16) 
+
+(xy 76.2 137.16)) (stroke (width 0) (type default)) (uuid 067bf8f8-94f6-45f5-a25f-42072fd4b9c8)) 
+
+(symbol (lib_id "Device:RotaryEncoder_Switch") (at 25.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "3a0a7cae-10fa-4d2a-aebe-5c283628bff8") 
+
+(property "Reference" "SW1" (at 25.4 150.81 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "RotaryEncoder_Switch" (at 25.4 153.35 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm" (at 21.59 156.906 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 25.4 154.366 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch" (at 25.4 160.97 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "B" (uuid "d0e52636-132c-4c6b-b822-aa8362f9b30b")) (pin "C" (uuid "d8d3ab8d-084d-4e28-ba85-ccac64933168")) (pin "A" (uuid "0732a03f-a219-4e74-9322-7e13791ad870")) (pin "S2" (uuid "156fc737-87f2-44c1-a465-a2257e93c6f1")) (pin "S1" (uuid "7ee37d81-5bb0-4c4e-ae99-383b367d3e3c")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW1") (unit 1))))) 
+
+(global_label "COL0" (shape input) (at 34.29 158.43 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 370d23d9-cedb-465c-80e1-07b7b16c1065) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 28.0391 158.43 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(wire (pts 
+
+(xy 33.02 158.43) 
+
+(xy 34.29 158.43)) (stroke (width 0) (type default)) (uuid dc31d1f8-15f4-4b15-a2e0-22c65d0e57ac)) 
+
+(symbol (lib_id "Device:D_Small") (at 33.02 169.86 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a7d2a07b-2019-4ec5-806b-9d020c442395") 
+
+(property "Reference" "D1" (at 34.29 168.59 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 34.29 171.13 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 33.02 169.86 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 33.02 169.86 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 33.02 169.86 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 33.02 169.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 33.02 169.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "30bea8fe-d24d-4056-91cd-9f6e0dabbda6")) (pin "2" (uuid "996c1575-5af4-4243-ba16-25bdc133276c")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D1") (unit 1))))) 
+
+(wire (pts 
+
+(xy 33.02 163.51) 
+
+(xy 33.02 167.32)) (stroke (width 0) (type default)) (uuid ef4fc19e-64b3-4f8f-b44f-e355e5c4a0c8)) 
+
+(wire (pts 
+
+(xy 33.02 172.4) 
+
+(xy 33.02 173.67)) (stroke (width 0) (type default)) (uuid 4bfef105-f26a-46d3-8dfb-ddeeea8cdc47)) 
+
+(wire (pts 
+
+(xy 33.02 173.67) 
+
+(xy 34.29 173.67)) (stroke (width 0) (type default)) (uuid bbeada4d-63f5-4d0b-8e91-8fcb161cc5ea)) 
+
+(global_label "ROW0" (shape input) (at 34.29 173.67 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 8bdc3aa1-7dbc-48de-8b62-918fa942487e) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 28.0391 173.67 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Device:RotaryEncoder_Switch") (at 65.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "68cd4ee1-d2fc-4d08-8b8a-bc061834011e") 
+
+(property "Reference" "SW2" (at 65.4 150.81 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "RotaryEncoder_Switch" (at 65.4 153.35 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm" (at 61.59 156.906 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 65.4 154.366 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch" (at 65.4 160.97 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "B" (uuid "f1a0d185-7094-4069-b0cc-387387da3005")) (pin "C" (uuid "226c73a7-f1db-4d9c-be1e-4a7107826e26")) (pin "A" (uuid "11841f56-575d-4a3c-9e1e-a88bcb33d4d8")) (pin "S2" (uuid "00a40b30-6fb5-4410-a008-548573e519c8")) (pin "S1" (uuid "fe287907-55cd-4093-a956-f401862ed2d2")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW2") (unit 1))))) 
+
+(global_label "COL1" (shape input) (at 74.29 158.43 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 3b053e18-9380-4db1-9db0-d7114cc1f2da) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 68.0391 158.43 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(wire (pts 
+
+(xy 73.02 158.43) 
+
+(xy 74.29 158.43)) (stroke (width 0) (type default)) (uuid 88872a3a-8a1a-45fa-a78e-3cbe76b62f7d)) 
+
+(symbol (lib_id "Device:D_Small") (at 73.02 169.86 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6b575d73-0ee9-45ba-a755-ff663f31854e") 
+
+(property "Reference" "D2" (at 74.29 168.59 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 74.29 171.13 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 73.02 169.86 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 73.02 169.86 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 73.02 169.86 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 73.02 169.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 73.02 169.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "dbb1181b-753d-46e6-8554-62917bab317f")) (pin "2" (uuid "64c65f0c-d256-41ca-bd2a-931daeb4ebc9")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D2") (unit 1))))) 
+
+(wire (pts 
+
+(xy 73.02 163.51) 
+
+(xy 73.02 167.32)) (stroke (width 0) (type default)) (uuid 019951ba-6ea6-4de0-ae61-a1ee2fd975ad)) 
+
+(wire (pts 
+
+(xy 73.02 172.4) 
+
+(xy 73.02 173.67)) (stroke (width 0) (type default)) (uuid 539aada5-150d-4143-ae9f-6828dfe761c2)) 
+
+(wire (pts 
+
+(xy 73.02 173.67) 
+
+(xy 74.29 173.67)) (stroke (width 0) (type default)) (uuid 83c05558-b760-4455-b115-ca148f3c234e)) 
+
+(global_label "ROW0" (shape input) (at 74.29 173.67 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid ebc004b1-6b27-4fb8-82fe-f80ae10216c3) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 68.0391 173.67 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Device:RotaryEncoder_Switch") (at 105.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "12c508a1-80ce-4081-aa06-97144cddbd69") 
+
+(property "Reference" "SW3" (at 105.4 150.81 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "RotaryEncoder_Switch" (at 105.4 153.35 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm" (at 101.59 156.906 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 105.4 154.366 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch" (at 105.4 160.97 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "B" (uuid "3e87c94c-3f25-4d7a-842a-1176ecc5966c")) (pin "C" (uuid "901fee6e-7daf-412c-8bbf-79c3981a2a6a")) (pin "A" (uuid "b388cddb-4e46-4d8c-8ce1-2d988fc431d5")) (pin "S2" (uuid "ed564548-e878-4cda-b6ea-6d8eb1bd97d0")) (pin "S1" (uuid "dd49fb1a-eca4-4f22-8ea0-57464cfec107")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW3") (unit 1))))) 
+
+(global_label "COL2" (shape input) (at 114.29 158.43 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9061b8a0-c155-4c47-9be7-5895d469343f) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 108.0391 158.43 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(wire (pts 
+
+(xy 113.02 158.43) 
+
+(xy 114.29 158.43)) (stroke (width 0) (type default)) (uuid 7e73c7bc-e589-4e6c-b20b-947178c6482d)) 
+
+(symbol (lib_id "Device:D_Small") (at 113.02 169.86 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7f264e64-14ad-411d-a237-9c7225dfd36b") 
+
+(property "Reference" "D3" (at 114.29 168.59 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 114.29 171.13 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 113.02 169.86 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 113.02 169.86 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 113.02 169.86 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 113.02 169.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 113.02 169.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e88e0396-ba2d-4e61-811e-abccbaf98203")) (pin "2" (uuid "ac515b11-f86c-4987-873f-657aadff38ae")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D3") (unit 1))))) 
+
+(wire (pts 
+
+(xy 113.02 163.51) 
+
+(xy 113.02 167.32)) (stroke (width 0) (type default)) (uuid 75dad2b2-b2a9-4f87-9a2e-eed0f66adc7e)) 
+
+(wire (pts 
+
+(xy 113.02 172.4) 
+
+(xy 113.02 173.67)) (stroke (width 0) (type default)) (uuid e15526be-77b2-46b4-9f28-0391b5f8b131)) 
+
+(wire (pts 
+
+(xy 113.02 173.67) 
+
+(xy 114.29 173.67)) (stroke (width 0) (type default)) (uuid 71ac20af-2b43-4a48-a969-98a7ab746e9e)) 
+
+(global_label "ROW0" (shape input) (at 114.29 173.67 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid d77c0f00-ea9a-41df-acee-20793d5dfcaa) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 108.0391 173.67 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(symbol (lib_id "Device:RotaryEncoder_Switch") (at 145.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "d64169bc-9021-4c65-b79c-b3177c04e195") 
+
+(property "Reference" "SW4" (at 145.4 150.81 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "RotaryEncoder_Switch" (at 145.4 153.35 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm" (at 141.59 156.906 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 145.4 154.366 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch" (at 145.4 160.97 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "B" (uuid "faa90f4e-8c4b-4b4e-948e-4951846747e5")) (pin "C" (uuid "4b8e94f1-88e6-4405-a47b-0dd9c48c0fef")) (pin "A" (uuid "c1c5bf96-7c2c-4b7e-a4c5-ac84de91d41d")) (pin "S2" (uuid "6d91cfef-0eac-4aaa-992b-6dcfdfe19bfc")) (pin "S1" (uuid "95c1d0d5-20a6-4744-bc1b-8a5792e2a6e5")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "SW4") (unit 1))))) 
+
+(global_label "COL3" (shape input) (at 154.29 158.43 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 5813af48-16ed-47ba-ad58-c9a90c9128d9) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 148.0391 158.43 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(wire (pts 
+
+(xy 153.02 158.43) 
+
+(xy 154.29 158.43)) (stroke (width 0) (type default)) (uuid 93a76ea8-3452-49b8-83d5-8acb56611422)) 
+
+(symbol (lib_id "Device:D_Small") (at 153.02 169.86 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cadea85f-5ef0-4dbf-a97b-eae9cbc09f1d") 
+
+(property "Reference" "D4" (at 154.29 168.59 90) (effects (font (size 1.27 1.27)) (justify right))) 
+
+(property "Value" "D" (at 154.29 171.13 90) (effects (font (size 1.27 1.27)) (justify right) (hide yes))) 
+
+(property "Footprint" "Diode_SMD:D_SOD-123F" (at 153.02 169.86 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "~" (at 153.02 169.86 90) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "" (at 153.02 169.86 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Sim.Device" "D" (at 153.02 169.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Sim.Pins" "1=K 2=A" (at 153.02 169.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "51d86ebe-a3ee-470c-aa62-0b68c5888548")) (pin "2" (uuid "1367e826-1976-4c72-baec-5ae8c821e2e7")) (instances (project "keyboard" (path "/d7b443c3-ae5b-4e69-936e-4250b0523101/e14dcbf1-57e5-491a-ab36-f2cb8a7eb533" (reference "D4") (unit 1))))) 
+
+(wire (pts 
+
+(xy 153.02 163.51) 
+
+(xy 153.02 167.32)) (stroke (width 0) (type default)) (uuid 00abe47e-3b75-467e-afc1-b804d4533217)) 
+
+(wire (pts 
+
+(xy 153.02 172.4) 
+
+(xy 153.02 173.67)) (stroke (width 0) (type default)) (uuid d1b45844-0cff-4261-8b5d-75d5ffb42c71)) 
+
+(wire (pts 
+
+(xy 153.02 173.67) 
+
+(xy 154.29 173.67)) (stroke (width 0) (type default)) (uuid 07dc53a0-2cdc-4f00-b529-cbc539f5915b)) 
+
+(global_label "ROW0" (shape input) (at 154.29 173.67 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 8c1b3625-8d52-495e-a544-9ba530d6d0b9) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 148.0391 173.67 0) (effects (font (size 1.27 1.27)) (justify right) hide))))

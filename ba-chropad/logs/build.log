@@ -1,0 +1,433 @@
+18:17:30: User layout: https://editor.keyboard-tools.xyz/#share=NrDeCIA9wLgAgLQBYB0AmArAGjuAxrLgMQCGZ54O4AzgLaHgBOA9gC4D6ApngIw-gBfKgAYswyrlH8RWNBPCiAzOAC6WAFBgohZOmy4C8cETymz8ug0FUeY+bZ4AdAHYB2Fx+ftPP5wnuyLgAcvgDUvp4AvAGKLgCcqhpa0PC6mEK4aHZUWU7OSL6gEc4uwPJZaC4YvgLFLirlWLHOAGyJmhApiKjpVIrZuP15eZ4wdc4A3PL9lc6zngAC4y4A5NNNLspqHdqpPRgZ4EgDR1h5wr4A-OMA9BIQhsTkFIfHswCqAAr3+AxEACY8YRoHgkeSsP4AM2hMOsuGOzQAcu8ALLtZI6fZUR7GMzmKgQoxEYQk0lw8DYcQ4B5-Z5kcnYPIAGQAKvJsLMACKI9kbZwAJTZKhUQA
+18:17:30: Labels prefixes: for rows: 'ROW', for columns: 'COL'
+18:17:30: Matrix size: 5x3
+18:17:31: Add COL0 net
+18:17:31: Add COL1 net
+18:17:31: Add COL2 net
+18:17:31: Add COL3 net
+18:17:31: Add GND net
+18:17:31: Add LEDIN net
+18:17:31: Add LEDOUT net
+18:17:31: Add Net-(D1-A) net
+18:17:31: Add Net-(D10-A) net
+18:17:31: Add Net-(D11-A) net
+18:17:31: Add Net-(D12-A) net
+18:17:31: Add Net-(D13-A) net
+18:17:31: Add Net-(D14-A) net
+18:17:31: Add Net-(D15-A) net
+18:17:31: Add Net-(D16-A) net
+18:17:31: Add Net-(D17-A) net
+18:17:31: Add Net-(D18-A) net
+18:17:31: Add Net-(D19-A) net
+18:17:31: Add Net-(D2-A) net
+18:17:31: Add Net-(D20-A) net
+18:17:31: Add Net-(D21-A) net
+18:17:31: Add Net-(D22-A) net
+18:17:31: Add Net-(D23-A) net
+18:17:31: Add Net-(D24-A) net
+18:17:31: Add Net-(D3-A) net
+18:17:31: Add Net-(D4-A) net
+18:17:31: Add Net-(D5-A) net
+18:17:31: Add Net-(D6-A) net
+18:17:31: Add Net-(D7-A) net
+18:17:31: Add Net-(D8-A) net
+18:17:31: Add Net-(D9-A) net
+18:17:31: Add Net-(LED1-DOUT) net
+18:17:31: Add Net-(LED10-DIN) net
+18:17:31: Add Net-(LED10-DOUT) net
+18:17:31: Add Net-(LED11-DOUT) net
+18:17:31: Add Net-(LED12-DOUT) net
+18:17:31: Add Net-(LED13-DOUT) net
+18:17:31: Add Net-(LED14-DOUT) net
+18:17:31: Add Net-(LED15-DOUT) net
+18:17:31: Add Net-(LED16-DOUT) net
+18:17:31: Add Net-(LED17-DOUT) net
+18:17:31: Add Net-(LED18-DOUT) net
+18:17:31: Add Net-(LED19-DOUT) net
+18:17:31: Add Net-(LED2-DOUT) net
+18:17:31: Add Net-(LED20-DOUT) net
+18:17:31: Add Net-(LED21-DOUT) net
+18:17:31: Add Net-(LED22-DOUT) net
+18:17:31: Add Net-(LED23-DOUT) net
+18:17:31: Add Net-(LED3-DOUT) net
+18:17:31: Add Net-(LED4-DOUT) net
+18:17:31: Add Net-(LED5-DOUT) net
+18:17:31: Add Net-(LED6-DOUT) net
+18:17:31: Add Net-(LED7-DOUT) net
+18:17:31: Add Net-(LED8-DOUT) net
+18:17:31: Add ROW0 net
+18:17:31: Add ROW1 net
+18:17:31: Add ROW2 net
+18:17:31: Add ROW3 net
+18:17:31: Add ROW4 net
+18:17:31: Add ROW5 net
+18:17:31: Add VCC net
+18:17:31: Add SW1 footprint
+18:17:31: Add D1 footprint
+18:17:31: Add LED1 footprint
+18:17:31: Add C1 footprint
+18:17:31: Add SW2 footprint
+18:17:31: Add D2 footprint
+18:17:31: Add LED2 footprint
+18:17:31: Add C2 footprint
+18:17:31: Add SW3 footprint
+18:17:31: Add D3 footprint
+18:17:31: Add LED3 footprint
+18:17:31: Add C3 footprint
+18:17:31: Add SW4 footprint
+18:17:31: Add D4 footprint
+18:17:31: Add LED4 footprint
+18:17:31: Add C4 footprint
+18:17:31: Add SW5 footprint
+18:17:31: Add D5 footprint
+18:17:31: Add LED5 footprint
+18:17:31: Add C5 footprint
+18:17:31: Add SW6 footprint
+18:17:31: Add D6 footprint
+18:17:31: Add LED6 footprint
+18:17:31: Add C6 footprint
+18:17:31: Add SW7 footprint
+18:17:31: Add D7 footprint
+18:17:32: Add LED7 footprint
+18:17:32: Add C7 footprint
+18:17:32: Add SW8 footprint
+18:17:32: Add D8 footprint
+18:17:32: Add LED8 footprint
+18:17:32: Add C8 footprint
+18:17:32: Add SW9 footprint
+18:17:32: Add D9 footprint
+18:17:32: Add LED9 footprint
+18:17:32: Add C9 footprint
+18:17:32: Add SW10 footprint
+18:17:32: Add D10 footprint
+18:17:32: Add LED10 footprint
+18:17:32: Add C10 footprint
+18:17:32: Add SW11 footprint
+18:17:32: Add D11 footprint
+18:17:32: Add LED11 footprint
+18:17:32: Add C11 footprint
+18:17:32: Add SW12 footprint
+18:17:32: Add D12 footprint
+18:17:32: Add LED12 footprint
+18:17:32: Add C12 footprint
+18:17:32: Add SW13 footprint
+18:17:32: Add D13 footprint
+18:17:32: Add LED13 footprint
+18:17:32: Add C13 footprint
+18:17:32: Add SW14 footprint
+18:17:32: Add D14 footprint
+18:17:33: Add LED14 footprint
+18:17:33: Add C14 footprint
+18:17:33: Add SW15 footprint
+18:17:33: Add D15 footprint
+18:17:33: Add LED15 footprint
+18:17:33: Add C15 footprint
+18:17:33: Add SW16 footprint
+18:17:33: Add D16 footprint
+18:17:33: Add LED16 footprint
+18:17:33: Add C16 footprint
+18:17:33: Add SW17 footprint
+18:17:33: Add D17 footprint
+18:17:33: Add LED17 footprint
+18:17:33: Add C17 footprint
+18:17:33: Add SW18 footprint
+18:17:33: Add D18 footprint
+18:17:33: Add LED18 footprint
+18:17:33: Add C18 footprint
+18:17:33: Add SW19 footprint
+18:17:33: Add D19 footprint
+18:17:33: Add LED19 footprint
+18:17:33: Add C19 footprint
+18:17:33: Add SW20 footprint
+18:17:33: Add D20 footprint
+18:17:33: Add LED20 footprint
+18:17:33: Add C20 footprint
+18:17:33: Add SW21 footprint
+18:17:34: Add D21 footprint
+18:17:34: Add LED21 footprint
+18:17:34: Add C21 footprint
+18:17:34: Add SW22 footprint
+18:17:34: Add D22 footprint
+18:17:34: Add LED22 footprint
+18:17:34: Add C22 footprint
+18:17:34: Add SW23 footprint
+18:17:34: Add D23 footprint
+18:17:34: Add LED23 footprint
+18:17:34: Add C23 footprint
+18:17:34: Add SW24 footprint
+18:17:34: Add D24 footprint
+18:17:34: Add LED24 footprint
+18:17:34: Add C24 footprint
+18:17:34: Detected layout convertible to matrix annotated keyboard
+18:17:34: Using key 1U distance: (19.05, 19.05) mm
+18:17:34: Layout offset: (71437500, -9525000)
+18:17:34: Diode info: [ElementInfo(annotation_format='D{}', position_option=<PositionOption.CUSTOM: 'Custom'>, position=ElementPosition(x=-6.0, y=-5.1, orientation=90.0, side=<Side.BACK: 'Back'>), template_path='', start_index=-1)]
+18:17:34: Placing additional elements for SW24
+18:17:34: Placing additional elements for SW23
+18:17:34: Placing additional elements for SW22
+18:17:34: Placing additional elements for SW21
+18:17:34: Placing additional elements for SW20
+18:17:34: Placing additional elements for SW19
+18:17:34: Placing additional elements for SW18
+18:17:34: Placing additional elements for SW17
+18:17:34: Placing additional elements for SW16
+18:17:34: Placing additional elements for SW15
+18:17:34: Placing additional elements for SW14
+18:17:34: Placing additional elements for SW13
+18:17:34: Placing additional elements for SW12
+18:17:34: Placing additional elements for SW11
+18:17:34: Placing additional elements for SW10
+18:17:34: Placing additional elements for SW9
+18:17:34: Placing additional elements for SW8
+18:17:34: Placing additional elements for SW7
+18:17:34: Placing additional elements for SW6
+18:17:34: Placing additional elements for SW5
+18:17:34: Placing additional elements for SW4
+18:17:34: Placing additional elements for SW3
+18:17:34: Placing additional elements for SW2
+18:17:34: Placing additional elements for SW1
+18:17:34: Routing SW24 with D24
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW24:2' at (62150000, 91450000) with pad 'D24:2' at (51150000, 88750000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(62150000, 91450000), (53850000, 91450000)]
+18:17:34: Adding track segment (B.Cu): [(53850000, 91450000), (51150000, 88750000)]
+18:17:34: Routing SW23 with D23
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW23:2' at (43100000, 91450000) with pad 'D23:2' at (32100000, 88750000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(43100000, 91450000), (34800000, 91450000)]
+18:17:34: Adding track segment (B.Cu): [(34800000, 91450000), (32100000, 88750000)]
+18:17:34: Routing SW22 with D22
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW22:2' at (24050000, 91450000) with pad 'D22:2' at (13050000, 88750000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(24050000, 91450000), (15750000, 91450000)]
+18:17:34: Adding track segment (B.Cu): [(15750000, 91450000), (13050000, 88750000)]
+18:17:34: Routing SW21 with D21
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW21:2' at (5000000, 91450000) with pad 'D21:2' at (-6000000, 88750000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(5000000, 91450000), (-3300000, 91450000)]
+18:17:34: Adding track segment (B.Cu): [(-3300000, 91450000), (-6000000, 88750000)]
+18:17:34: Routing SW20 with D20
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW20:2' at (62150000, 72400000) with pad 'D20:2' at (51150000, 69700000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(62150000, 72400000), (53850000, 72400000)]
+18:17:34: Adding track segment (B.Cu): [(53850000, 72400000), (51150000, 69700000)]
+18:17:34: Routing SW19 with D19
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW19:2' at (43100000, 72400000) with pad 'D19:2' at (32100000, 69700000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(43100000, 72400000), (34800000, 72400000)]
+18:17:34: Adding track segment (B.Cu): [(34800000, 72400000), (32100000, 69700000)]
+18:17:34: Routing SW18 with D18
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW18:2' at (24050000, 72400000) with pad 'D18:2' at (13050000, 69700000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(24050000, 72400000), (15750000, 72400000)]
+18:17:34: Adding track segment (B.Cu): [(15750000, 72400000), (13050000, 69700000)]
+18:17:34: Routing SW17 with D17
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW17:2' at (5000000, 72400000) with pad 'D17:2' at (-6000000, 69700000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(5000000, 72400000), (-3300000, 72400000)]
+18:17:34: Adding track segment (B.Cu): [(-3300000, 72400000), (-6000000, 69700000)]
+18:17:34: Routing SW16 with D16
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW16:2' at (62150000, 53350000) with pad 'D16:2' at (51150000, 50650000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(62150000, 53350000), (53850000, 53350000)]
+18:17:34: Adding track segment (B.Cu): [(53850000, 53350000), (51150000, 50650000)]
+18:17:34: Routing SW15 with D15
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW15:2' at (43100000, 53350000) with pad 'D15:2' at (32100000, 50650000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(43100000, 53350000), (34800000, 53350000)]
+18:17:34: Adding track segment (B.Cu): [(34800000, 53350000), (32100000, 50650000)]
+18:17:34: Routing SW14 with D14
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW14:2' at (24050000, 53350000) with pad 'D14:2' at (13050000, 50650000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(24050000, 53350000), (15750000, 53350000)]
+18:17:34: Adding track segment (B.Cu): [(15750000, 53350000), (13050000, 50650000)]
+18:17:34: Routing SW13 with D13
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW13:2' at (5000000, 53350000) with pad 'D13:2' at (-6000000, 50650000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(5000000, 53350000), (-3300000, 53350000)]
+18:17:34: Adding track segment (B.Cu): [(-3300000, 53350000), (-6000000, 50650000)]
+18:17:34: Routing SW12 with D12
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW12:2' at (62150000, 34300000) with pad 'D12:2' at (51150000, 31600000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(62150000, 34300000), (53850000, 34300000)]
+18:17:34: Adding track segment (B.Cu): [(53850000, 34300000), (51150000, 31600000)]
+18:17:34: Routing SW11 with D11
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW11:2' at (43100000, 34300000) with pad 'D11:2' at (32100000, 31600000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(43100000, 34300000), (34800000, 34300000)]
+18:17:34: Adding track segment (B.Cu): [(34800000, 34300000), (32100000, 31600000)]
+18:17:34: Routing SW10 with D10
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW10:2' at (24050000, 34300000) with pad 'D10:2' at (13050000, 31600000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(24050000, 34300000), (15750000, 34300000)]
+18:17:34: Adding track segment (B.Cu): [(15750000, 34300000), (13050000, 31600000)]
+18:17:34: Routing SW9 with D9
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW9:2' at (5000000, 34300000) with pad 'D9:2' at (-6000000, 31600000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(5000000, 34300000), (-3300000, 34300000)]
+18:17:34: Adding track segment (B.Cu): [(-3300000, 34300000), (-6000000, 31600000)]
+18:17:34: Routing SW8 with D8
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW8:2' at (62150000, 15250000) with pad 'D8:2' at (51150000, 12550000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(62150000, 15250000), (53850000, 15250000)]
+18:17:34: Adding track segment (B.Cu): [(53850000, 15250000), (51150000, 12550000)]
+18:17:34: Routing SW7 with D7
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW7:2' at (43100000, 15250000) with pad 'D7:2' at (32100000, 12550000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(43100000, 15250000), (34800000, 15250000)]
+18:17:34: Adding track segment (B.Cu): [(34800000, 15250000), (32100000, 12550000)]
+18:17:34: Routing SW6 with D6
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW6:2' at (24050000, 15250000) with pad 'D6:2' at (13050000, 12550000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(24050000, 15250000), (15750000, 15250000)]
+18:17:34: Adding track segment (B.Cu): [(15750000, 15250000), (13050000, 12550000)]
+18:17:34: Routing SW5 with D5
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW5:2' at (5000000, 15250000) with pad 'D5:2' at (-6000000, 12550000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(5000000, 15250000), (-3300000, 15250000)]
+18:17:34: Adding track segment (B.Cu): [(-3300000, 15250000), (-6000000, 12550000)]
+18:17:34: Routing SW4 with D4
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW4:S2' at (64150000, -2500000) with pad 'D4:2' at (43650000, -9000000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(64150000, -2500000), (57650000, -9000000)]
+18:17:34: Adding track segment (B.Cu): [(57650000, -9000000), (43650000, -9000000)]
+18:17:34: Routing SW3 with D3
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW3:S2' at (45100000, -2500000) with pad 'D3:2' at (24600000, -9000000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(45100000, -2500000), (38600000, -9000000)]
+18:17:34: Adding track segment (B.Cu): [(38600000, -9000000), (24600000, -9000000)]
+18:17:34: Routing SW2 with D2
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW2:S2' at (26050000, -2500000) with pad 'D2:2' at (5550000, -9000000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(26050000, -2500000), (19550000, -9000000)]
+18:17:34: Adding track segment (B.Cu): [(19550000, -9000000), (5550000, -9000000)]
+18:17:34: Routing SW1 with D1
+18:17:34: Using internal autorouter method
+18:17:34: Routing pad 'SW1:S2' at (7000000, -2500000) with pad 'D1:2' at (-13500000, -9000000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(7000000, -2500000), (500000, -9000000)]
+18:17:34: Adding track segment (B.Cu): [(500000, -9000000), (-13500000, -9000000)]
+18:17:34: Routing COL1 pads
+18:17:34: Routing pad 'SW6:1' at (19050000, 13150000) with pad 'SW10:1' at (19050000, 32200000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(19050000, 13150000), (19050000, 32200000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW10:1' at (19050000, 32200000) with pad 'SW14:1' at (19050000, 51250000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(19050000, 32200000), (19050000, 51250000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW14:1' at (19050000, 51250000) with pad 'SW18:1' at (19050000, 70300000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(19050000, 51250000), (19050000, 70300000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW18:1' at (19050000, 70300000) with pad 'SW22:1' at (19050000, 89350000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(19050000, 70300000), (19050000, 89350000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW6:1' at (19050000, 13150000) with pad 'SW2:S1' at (26050000, 2500000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(19050000, 13150000), (19050000, 9500000)]
+18:17:34: Adding track segment (F.Cu): [(19050000, 9500000), (26050000, 2500000)]
+18:17:34: Routing ROW2 pads
+18:17:34: Routing pad 'D9:1' at (-6000000, 34400000) with pad 'D10:1' at (13050000, 34400000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(-6000000, 34400000), (13050000, 34400000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D10:1' at (13050000, 34400000) with pad 'D11:1' at (32100000, 34400000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(13050000, 34400000), (32100000, 34400000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D11:1' at (32100000, 34400000) with pad 'D12:1' at (51150000, 34400000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(32100000, 34400000), (51150000, 34400000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing ROW0 pads
+18:17:34: Routing pad 'D1:1' at (-13500000, -6200000) with pad 'D2:1' at (5550000, -6200000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(-13500000, -6200000), (5550000, -6200000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D2:1' at (5550000, -6200000) with pad 'D3:1' at (24600000, -6200000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(5550000, -6200000), (24600000, -6200000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D3:1' at (24600000, -6200000) with pad 'D4:1' at (43650000, -6200000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(24600000, -6200000), (43650000, -6200000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing COL3 pads
+18:17:34: Routing pad 'SW8:1' at (57150000, 13150000) with pad 'SW12:1' at (57150000, 32200000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(57150000, 13150000), (57150000, 32200000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW12:1' at (57150000, 32200000) with pad 'SW16:1' at (57150000, 51250000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(57150000, 32200000), (57150000, 51250000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW16:1' at (57150000, 51250000) with pad 'SW20:1' at (57150000, 70300000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(57150000, 51250000), (57150000, 70300000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW20:1' at (57150000, 70300000) with pad 'SW24:1' at (57150000, 89350000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(57150000, 70300000), (57150000, 89350000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW8:1' at (57150000, 13150000) with pad 'SW4:S1' at (64150000, 2500000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(57150000, 13150000), (57150000, 9500000)]
+18:17:34: Adding track segment (F.Cu): [(57150000, 9500000), (64150000, 2500000)]
+18:17:34: Routing COL0 pads
+18:17:34: Routing pad 'SW5:1' at (0, 13150000) with pad 'SW9:1' at (0, 32200000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(0, 13150000), (0, 32200000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW9:1' at (0, 32200000) with pad 'SW13:1' at (0, 51250000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(0, 32200000), (0, 51250000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW13:1' at (0, 51250000) with pad 'SW17:1' at (0, 70300000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(0, 51250000), (0, 70300000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW17:1' at (0, 70300000) with pad 'SW21:1' at (0, 89350000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(0, 70300000), (0, 89350000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW5:1' at (0, 13150000) with pad 'SW1:S1' at (7000000, 2500000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(0, 13150000), (0, 9500000)]
+18:17:34: Adding track segment (F.Cu): [(0, 9500000), (7000000, 2500000)]
+18:17:34: Routing ROW4 pads
+18:17:34: Routing pad 'D17:1' at (-6000000, 72500000) with pad 'D18:1' at (13050000, 72500000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(-6000000, 72500000), (13050000, 72500000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D18:1' at (13050000, 72500000) with pad 'D19:1' at (32100000, 72500000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(13050000, 72500000), (32100000, 72500000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D19:1' at (32100000, 72500000) with pad 'D20:1' at (51150000, 72500000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(32100000, 72500000), (51150000, 72500000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing ROW1 pads
+18:17:34: Routing pad 'D5:1' at (-6000000, 15350000) with pad 'D6:1' at (13050000, 15350000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(-6000000, 15350000), (13050000, 15350000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D6:1' at (13050000, 15350000) with pad 'D7:1' at (32100000, 15350000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(13050000, 15350000), (32100000, 15350000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D7:1' at (32100000, 15350000) with pad 'D8:1' at (51150000, 15350000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(32100000, 15350000), (51150000, 15350000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing ROW5 pads
+18:17:34: Routing pad 'D21:1' at (-6000000, 91550000) with pad 'D22:1' at (13050000, 91550000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(-6000000, 91550000), (13050000, 91550000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D22:1' at (13050000, 91550000) with pad 'D23:1' at (32100000, 91550000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(13050000, 91550000), (32100000, 91550000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D23:1' at (32100000, 91550000) with pad 'D24:1' at (51150000, 91550000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(32100000, 91550000), (51150000, 91550000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing ROW3 pads
+18:17:34: Routing pad 'D13:1' at (-6000000, 53450000) with pad 'D14:1' at (13050000, 53450000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(-6000000, 53450000), (13050000, 53450000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D14:1' at (13050000, 53450000) with pad 'D15:1' at (32100000, 53450000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(13050000, 53450000), (32100000, 53450000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'D15:1' at (32100000, 53450000) with pad 'D16:1' at (51150000, 53450000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (B.Cu): [(32100000, 53450000), (51150000, 53450000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing COL2 pads
+18:17:34: Routing pad 'SW7:1' at (38100000, 13150000) with pad 'SW11:1' at (38100000, 32200000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(38100000, 13150000), (38100000, 32200000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW11:1' at (38100000, 32200000) with pad 'SW15:1' at (38100000, 51250000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(38100000, 32200000), (38100000, 51250000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW15:1' at (38100000, 51250000) with pad 'SW19:1' at (38100000, 70300000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(38100000, 51250000), (38100000, 70300000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW19:1' at (38100000, 70300000) with pad 'SW23:1' at (38100000, 89350000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(38100000, 70300000), (38100000, 89350000)]
+18:17:34: Could not add track segment due to detected collision
+18:17:34: Routing pad 'SW7:1' at (38100000, 13150000) with pad 'SW3:S1' at (45100000, 2500000) using coordinate system rotated by 0 degree(s)
+18:17:34: Adding track segment (F.Cu): [(38100000, 13150000), (38100000, 9500000)]
+18:17:34: Adding track segment (F.Cu): [(38100000, 9500000), (45100000, 2500000)]
+18:17:34: Removing dangling tracks
