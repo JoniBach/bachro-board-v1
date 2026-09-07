@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Switch_Keyboard_Kailh") (type "KiCad") (uri "${KIPRJMOD}/footprints/Switch_Keyboard_Kailh.pretty") (options "") (descr ""))
+	(lib (name "Bachro") (type "KiCad") (uri "${KIPRJMOD}/footprints/Bachro.pretty") (options "") (descr ""))
+	(lib (name "marbastlib-various") (type "KiCad") (uri "H:/workspaces/kicad/marbastlib/footprints/marbastlib-various.pretty") (options "") (descr ""))
+)

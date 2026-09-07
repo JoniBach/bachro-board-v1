@@ -1,0 +1,10 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"_16, _15, _14, _13, _12, _11, _10, _9, _8, _7, _6, _5, _4, _3, _2, ",,16,,
+"D61, D62, D63, D64, D65, D66, D67, D68, D69, D70, D71, D72, D73, D74, D75, D76, D77, D78, D79, D80, D81, D82, D83, D84",Diode_DO-35,24,D,
+J1,OLED_128x32,1,OLED_128x32,
+J2,PinSocket_1x04_P2.54mm_Horizontal,1,Conn_01x04_Pin,
+"J3, J4",PinHeader_1x04_P2.54mm_Horizontal,2,Conn_01x04_Pin,
+"R1, R2",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,2,4.7k,
+RZ1,RP2040_Zero,1,RP2040-Zero,
+"SW1, SW2, SW3, SW4",Choc_V1V2_Encoder,4,RotaryEncoder_Switch,
+"SW62, SW63, SW64, SW65, SW66, SW67, SW68, SW69, SW70, SW71, SW72, SW73, SW74, SW75, SW76, SW78, SW79, SW80, SW81, SW82",SW_Kailh_Choc_V1V2_1.00u,20,SW_Push,

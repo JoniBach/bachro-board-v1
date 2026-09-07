@@ -1,0 +1,4 @@
+# Editor-local file history (e.g. VS Code Local History extension).
+# These are per-folder nested git repos, not real project content --
+# they break `git add -A` when one has no commit checked out.
+.history/

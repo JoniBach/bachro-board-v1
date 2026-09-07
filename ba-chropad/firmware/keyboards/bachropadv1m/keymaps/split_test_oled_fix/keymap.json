@@ -1,0 +1,21 @@
+{
+    "config": {
+        "matrix_size": {
+            "rows": 12,
+            "cols": 4
+        },
+        "split": {
+            "enabled": true,
+            "serial": {
+                "driver": "vendor",
+                "pin": "GP28"
+            },
+            "usb_detect": {
+                "enabled": true
+            }
+        },
+        "features": {
+            "oled": true
+        }
+    }
+}
